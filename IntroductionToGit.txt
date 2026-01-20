@@ -1,0 +1,21 @@
+1. Configuration
+git config
+Usage: git config –global user.name &quot;[name]&quot;
+Usage: git config –global user.email &quot;[email address]&quot;
+This command sets the author name and email address respectively to be
+used with your commits.
+git config --global core.editor &quot;code --wait&quot; Makes VSCode as the
+default editor
+git config --global -e Edit settings
+git config --global --list View your Git configuration.
+
+2. Repository Management
+git init
+create a repository for version control named ”git-demo-project”
+$ mkdir git-demo-project
+$ cd git-demo-project/
+Now, initialize the repository using following command
+Usage: git init
+OR
+Usage: git init [repository name]
+This command is used to start a new repository.
